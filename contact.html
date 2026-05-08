@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - O. Gogwin | Premium Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Premium Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-text">O. Gogwin</span>
+                    <span class="logo-accent">.</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Work</a>
+                    <a href="index.html#about" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="contact-hero-content">
+                <div class="contact-badge">Get In Touch</div>
+                <h1 class="contact-hero-title">Let's Create Something Extraordinary</h1>
+                <p class="contact-hero-subtitle">Ready to elevate your brand with premium design? I'm here to bring your vision to life with exceptional creativity and professional expertise.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <section class="contact-methods">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Connect Directly</h2>
+                <p class="section-subtitle">Choose your preferred way to start our collaboration</p>
+            </div>
+            
+            <div class="contact-grid">
+                <article class="contact-card primary">
+                    <div class="contact-icon">
+                        <span class="icon">📧</span>
+                    </div>
+                    <div class="contact-content">
+                        <h3 class="contact-title">Email</h3>
+                        <p class="contact-description">For detailed project inquiries and collaboration proposals</p>
+                        <a href="mailto:hello@ogogwin.com" class="contact-link">hello@ogogwin.com</a>
+                    </div>
+                </article>
+
+                <article class="contact-card">
+                    <div class="contact-icon">
+                        <span class="icon">💬</span>
+                    </div>
+                    <div class="contact-content">
+                        <h3 class="contact-title">WhatsApp</h3>
+                        <p class="contact-description">Quick consultations and urgent project discussions</p>
+                        <a href="https://wa.me/" class="contact-link">Start Conversation</a>
+                    </div>
+                </article>
+
+                <article class="contact-card">
+                    <div class="contact-icon">
+                        <span class="icon">📷</span>
+                    </div>
+                    <div class="contact-content">
+                        <h3 class="contact-title">Instagram</h3>
+                        <p class="contact-description">Follow my creative journey and latest work</p>
+                        <a href="https://instagram.com/" class="contact-link">@ogogwin</a>
+                    </div>
+                </article>
+
+                <article class="contact-card">
+                    <div class="contact-icon">
+                        <span class="icon">💼</span>
+                    </div>
+                    <div class="contact-content">
+                        <h3 class="contact-title">LinkedIn</h3>
+                        <p class="contact-description">Professional network and business inquiries</p>
+                        <a href="https://linkedin.com/" class="contact-link">Connect Professionally</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2 class="form-title">Send a Message</h2>
+                    <p class="form-subtitle">Tell me about your project and I'll get back to you within 24 hours</p>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company" class="form-label">Company</label>
+                        <input type="text" id="company" name="company" class="form-input">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="project-type" class="form-label">Project Type *</label>
+                        <select id="project-type" name="project-type" class="form-select" required>
+                            <option value="">Select a project type</option>
+                            <option value="brand-identity">Brand Identity</option>
+                            <option value="logo-design">Logo Design</option>
+                            <option value="web-design">Web Design</option>
+                            <option value="ui-ux">UI/UX Design</option>
+                            <option value="packaging">Package Design</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="budget" class="form-label">Budget Range</label>
+                        <select id="budget" name="budget" class="form-select">
+                            <option value="">Select budget range</option>
+                            <option value="5k-10k">$5,000 - $10,000</option>
+                            <option value="10k-25k">$10,000 - $25,000</option>
+                            <option value="25k-50k">$25,000 - $50,000</option>
+                            <option value="50k+">$50,000+</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">Project Details *</label>
+                        <textarea id="message" name="message" rows="6" class="form-textarea" required placeholder="Tell me about your vision, goals, and timeline..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">O. Gogwin</span>
+                        <span class="logo-accent">.</span>
+                    </div>
+                    <p class="footer-tagline">Premium Graphic Design Excellence</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Navigation</h4>
+                        <a href="index.html">Featured Work</a>
+                        <a href="index.html#about">About</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <a href="#">Brand Identity</a>
+                        <a href="#">Logo Design</a>
+                        <a href="#">Web Design</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 O. Gogwin. All rights reserved. | Premium Graphic Design Services</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
